@@ -1,5 +1,9 @@
 # Experimental Features listings
 
+## 04 August 2021
+### Known Issues: 
+- cv2 Assertion Error. **How to solve? Unknown. Try another model or restart the program (no guarantee will solve the problem)** . 
+
 ## 26 July 2021
 - New development branch with added PyTorch implementation (taken from [Yet-Another-EfficientDet-Pytorch](https://github.com/zylo117/Yet-Another-EfficientDet-Pytorch/tree/master)). After some changes to use PyTorch for most calculations, while somewhat laggy (due to CPU constraint running at 100%, one believes), it works! 
 - CPU is running at 100% due to `efficientnet.utils_extra` using CPU to calculate some values. One tries to implement it in PyTorch putting calculations on CUDA. This does decrease CPU usage, yet adds (perhaps unnecessary) overhead, perhaps even worse, converting back to CPU is a must to get the integer value. Hence, memory bandwidth transferring between GPU and CPU further restraint, hence the calculation is left on CPU. If required, could uncomment the code that one wrotes for putting on CUDA (and test, make changes until one find a way to make it sufficiently effective and/or efficient). 
