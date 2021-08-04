@@ -1,6 +1,8 @@
 # Experimental Features listings
 
 ## 04 August 2021
+- Included Fast Neural Style Transfer (FNST) model. Note the output is funny but not quite beautiful in one's viewpoint (whom one isn't very artistic hah)!
+- Moved `show_frame` and their equivalent functions to another file `show_frame_utils`. Now, **additional value might be available to change in that file. E.g. EfficientDet's detection threshold**. 
 ### Known Issues: 
 - cv2 Assertion Error. **How to solve? Unknown. Try another model or restart the program (no guarantee will solve the problem)** . 
 
