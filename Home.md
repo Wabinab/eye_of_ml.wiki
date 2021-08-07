@@ -1,5 +1,9 @@
 # Experimental Features listings
 
+## 07 August 2021
+- Edge detection model added. Using Canny edge detection from https://github.com/DCurro/CannyEdgePytorch/blob/master/canny.py
+- Considering removing unneeded features as the code is a little bit stuffed. Perhaps removing EfficientDet as it might not be required (heavy GPU required for computation, model size (much) larger than Yolov5 another reason). Otherwise, consider removing FNST as it doesn't give good results. 
+
 ## 04 August 2021
 - Included Fast Neural Style Transfer (FNST) model. Note the output is funny but not quite beautiful in one's viewpoint (whom one isn't very artistic hah)!
 - Moved `show_frame` and their equivalent functions to another file `show_frame_utils`. Now, **additional value might be available to change in that file. E.g. EfficientDet's detection threshold**. 
